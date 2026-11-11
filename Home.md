@@ -47,6 +47,9 @@ graph LR
 
 ### 🚀 Feature (도메인 기능 구현)
 한옥·동네 탐색, AI 기반 여정 추천, 오디오 가이드 등 핵심 비즈니스 로직의 구현과 최적화 기록입니다.
+* [[지도 공동 편집: WebSocket부터 C4, 멱등성, 다중 인스턴스 확장까지|Feature-Map-Collab-WebSocket-Idempotency-Scaling]]
+  * *배경*: Liveblocks 중심 상태를 OnMaru 도메인과 PostgreSQL 이벤트 이력으로 내재화
+  * *핵심*: 방별 Actor 직렬 처리, `opId` 멱등성, `seq` replay, Redis 확장 시 지켜야 할 쓰기 소유권
 * *AI 여정 생성 런타임 라이프사이클과 SSE 실시간 스트리밍 (준비 중)*
 * *ODII 한국관광공사 오디오 도슨트 데이터 동기화 및 캐싱 (준비 중)*
 * *방문 리뷰 멱등성(Idempotency) 보장과 소유권 은닉화 (준비 중)*

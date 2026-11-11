@@ -14,6 +14,7 @@
 ---
 
 ### 🚀 Feature (도메인 기능 구현)
+* [[지도 공동 편집: WebSocket, 멱등성, 다중 인스턴스 확장|Feature-Map-Collab-WebSocket-Idempotency-Scaling]]
 * *한옥·동네 탐색 및 AI 여정 추천 엔진 (준비 중)*
 * *ODII 한국관광공사 오디오 도슨트 스트리밍 (준비 중)*
 * *방문 리뷰 멱등성(Idempotency) 및 소유권 은닉 (준비 중)*
